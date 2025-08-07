@@ -7,7 +7,9 @@ A modern, production-ready React 19 boilerplate with TypeScript, Tailwind CSS, E
 Experience the React 19 features in action:
 
 <div align="center">
-[![Deploy with Vercel](https://vercel.com/button)](https://react-18-19-feature-explorer.vercel.app/)
+
+[![Deploy with Vercel](https://vercel.com/button)](https://react-18-19-feature-explorer.vercel.app)
+
 </div>
 
 ## 🚀 Features
